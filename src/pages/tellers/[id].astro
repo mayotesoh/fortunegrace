@@ -29,9 +29,9 @@ const styleText = teller.styleDesc || teller.styles.join(' / ');
 // プロフィール表示行（占術→得意相談→鑑定スタイル）
 // ※受付時間は「載せない」方針（受付外と誤解され機会損失になるため）。予約は公式LINEで指名・日程調整。
 const rows = [
-  { icon: '🔮', label: 'メイン占術', values: teller.arts },
-  { icon: '💬', label: '得意相談', values: teller.specialties },
-  { icon: '🤝', label: '鑑定スタイル', text: styleText },
+  { icon: '✦', label: 'メイン占術', values: teller.arts },
+  { icon: '✦', label: '得意相談', values: teller.specialties },
+  { icon: '✦', label: '鑑定スタイル', text: styleText },
 ].filter((r) => (r.values && r.values.length > 0) || (r.text && r.text.length > 0));
 ---
 
@@ -96,7 +96,7 @@ const rows = [
               teller.price && (
                 <div class="spec-row">
                   <dt class="spec-label">
-                    <span class="spec-icon">🎫</span>
+                    <span class="spec-icon">✦</span>
                     料金目安
                   </dt>
                   <dd class="spec-value">{teller.price}</dd>
